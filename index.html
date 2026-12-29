@@ -799,8 +799,6 @@
     });
     vid.addEventListener("error", () => {
       state.videoError = true;
-      document.getElementById("videoStatusNote").innerHTML =
-        "<strong>Dosya bulunamadı:</strong> Yerel testte veya GitHub'da <code>video_1.mp4</code> henüz aynı klasörde değil. Yine de <em>Göreve Geç</em> ile devam edebilirsin.";
     });
 
     document.getElementById("btnAfterVideo").addEventListener("click", () => {
